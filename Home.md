@@ -1,1 +1,1 @@
-Welcome to the cookbook wiki!
+This Wiki contains a collection of "recipes" for doing various boring tasks (varying from installing certain software to cooking certain dishes), that I've nevertheless chosen not to fully automate.
