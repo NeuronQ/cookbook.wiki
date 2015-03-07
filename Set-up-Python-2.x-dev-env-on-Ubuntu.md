@@ -1,6 +1,6 @@
 # How to set up a proper Python 2.x development environment on Ubuntu Linux (14.10 x86_64)
 
-## 1. Install PIP (pre-installed for Python 2.7.9 and up)
+## 1. Install PIP (only for Python 2.7.8 and older because it's pre-installed for Python 2.7.9 and up)
 
 Source: https://pip.pypa.io/en/latest/installing.html
 
