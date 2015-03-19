@@ -132,4 +132,7 @@ server {
 
 ```
 sudo apt-get install phpmyadmin
+sudo ln -s /usr/share/phpmyadmin /usr/share/nginx/html
+sudo php5enmod -s ALL mcrypt
+```
 
