@@ -122,10 +122,14 @@ server {
 
     # WARNING: this rule could cause problems in some cases, take care!
     # Remove trailing slash to please routing system.
-    if (!-d $request_filename) {
-        rewrite     ^/((?!index.php).+)/$ /$1 permanent;
-    }
+    #if (!-d $request_filename) {
+    #    rewrite     ^/((?!index.php).+)/$ /$1 permanent;
+    #}
 }
 ```
 
+## PHPMyAdmin
+
+```
+sudo apt-get install phpmyadmin
 
