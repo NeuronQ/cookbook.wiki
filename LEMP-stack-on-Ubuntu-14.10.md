@@ -18,7 +18,7 @@ sudo mysql_secure_installation
 
 ## PHP 5 (5.5)
 
-**Note:** DO NOT install the package simply named `php5`, because on this Ubuntu version it drags in Apache 2 as a dependency and you probably don't want that.
+**Note:** DO NOT install the package simply named `php5`, because on this Ubuntu version it drags in Apache 2 as a dependency and you probably don't want that, and it'l also terribly outdated.
 
 ```
 sudo apt-get install php5-cli php5-fpm php5-mysqlnd
@@ -136,3 +136,20 @@ sudo ln -s /usr/share/phpmyadmin /usr/share/nginx/html
 sudo php5enmod -s ALL mcrypt
 ```
 
+## Composer (if you want it globally)
+
+```
+curl -sS https://getcomposer.org/installer | php
+sudo mv composer.phar /usr/local/bin/composer
+```
+
+## PHPUnit (globally)
+
+**Note:** DO NOT install the distro package `composer` bacause it might drag in `apache2` as a dependency and it's also very outdated.
+
+```
+wget https://phar.phpunit.de/phpunit.phar
+chmod +x phpunit.phar
+sudo mv phpunit.phar /usr/local/bin/phpunit
+phpunit --version
+```
