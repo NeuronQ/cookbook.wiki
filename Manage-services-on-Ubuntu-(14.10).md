@@ -33,6 +33,6 @@ To re-enable autostarting remove 'manual' from this file (ore remove the file it
 
 ## Init.d
 
-`sudo update-rc.d apache2 disable`
+`sudo update-rc.d <service_name> disable`
 
-`sudo update-rc.d apache2 enable`
+`sudo update-rc.d <service_name> enable`
