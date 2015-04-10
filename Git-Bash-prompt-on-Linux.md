@@ -10,6 +10,8 @@ git clone https://github.com/magicmonty/bash-git-prompt.git .bash-git-prompt
 ```
 # Git Bash prompt
 GIT_PROMPT_ONLY_IN_REPO=1
+# set this for Ubuntu otherwise symbols will be unreadable with the default Ubuntu terminal font:
+GIT_PROMPT_THEME="Default_Ubuntu"
 Time12a="\$(date +%H:%M:%S)"
 source ~/.bash-git-prompt/gitprompt.sh
 ```
