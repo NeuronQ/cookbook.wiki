@@ -25,3 +25,21 @@ Source: http://docs.python-guide.org/en/latest/dev/virtualenvs/
 `sudo apt-get ipython ipython-qtconsole ipython-notebook`
 
 Note: we do it this way because trying to get these to install using PIP is pure pain, so let's just grab the more or less outdated distro package and get back to making cool stuff...
+
+#### Set up iPython autoreload because we're always too lazy to remember what to reload:
+
+Source: https://ipython.org/ipython-doc/dev/config/extensions/autoreload.html
+
+`ipython profile create` ...if the files referenced below don't already exist.
+
+Set `c.TerminalIPythonApp.exec_lines` in `~/.ipython/profile_default/ipython_config.py`, and `c.IPKernelApp.exec_lines` in `~/.ipython/profile_default/ipython_qtconsole_config.py` to:
+
+
+```
+[
+    '%load_ext autoreload',
+    '%autoreload 2'
+]
+```
+
+
