@@ -8,5 +8,18 @@
 }
 ```
 
-2. `bower init`
+2. `$ bower init` (make sure to answer *yes* at the question asking you if it's private, or to add `"private": true` to the generated `bower.json`)
 
+# Basic usage
+
+`$ bower search <whatever...>`
+
+`$ bower install <whatever...>`
+
+Search online at: http://bower.io/search
+
+# Help
+
+`$ bower help`
+
+`$ bower help <whatever...>`
