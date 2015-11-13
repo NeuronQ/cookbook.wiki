@@ -14,9 +14,11 @@
 
 `$ bower search <whatever...>`
 
+Search online at: http://bower.io/search
+
 `$ bower install <whatever...>`
 
-Search online at: http://bower.io/search
+**Tip:** Install the components with most dependencies first (eg. do `$ bower install bootstrap` before `$ bower install jquery` ...because this way you're proably not even have to type the latter).
 
 # Help
 
