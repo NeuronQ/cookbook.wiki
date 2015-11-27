@@ -16,7 +16,9 @@
 
 Search online at: http://bower.io/search
 
-`$ bower install <whatever...>`
+`$ bower install --save <whatever...>`
+
+**Note:** Don't forget the `--save` if you wan the dependencies saved in `bower.json` (hint: yes, **you do want this**)!
 
 **Tip:** Install the components with most dependencies first (eg. do `$ bower install bootstrap` before `$ bower install jquery` ...because this way you're proably not even have to type the latter).
 
