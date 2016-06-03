@@ -23,6 +23,7 @@ choco install windirstat -y
 choco install filezilla -y
 choco install audacity -y
 choco install deluge -y
+choco install rufus -y
 ```
 
 ## For users (personal preference)
@@ -30,6 +31,9 @@ choco install deluge -y
 ```
 choco install googledrive -y
 choco install dropbox -y
+
+choco install xnview -y
+choco install xnviewmp -y
 ```
 
 ## For devs - general
@@ -39,6 +43,7 @@ choco install dropbox -y
 choco install conemu -y
 choco install curl -y
 choco install wget -y
+choco install patheditor -y
 
 # FTS, SFTP, SSH, Keys
 choco install putty -y
@@ -58,6 +63,11 @@ choco install vagrant -y
 
 # A tail GUI for interactive logs viewing
 choco install baretail -y
+
+# Advanced color picker
+choco install jcpicker
+# Basic QUICK color picker
+choco install instanteyedropper -y
 ```
 
 ## For devs - language/tech-stack specific
