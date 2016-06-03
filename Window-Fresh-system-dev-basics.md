@@ -65,7 +65,15 @@ choco install baretail -y
 ```
 choco install jdk8 -y
 choco install php -y
+
+# DBs
+choco install mysql
+choco install postgresql
 choco install mongodb -y
+
+# DB UIs
+choco install mongochef -y
+choco install dbeaver -y
 ```
 
 ## For devs - personal preference tools
