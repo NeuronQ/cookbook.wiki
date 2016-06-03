@@ -1,9 +1,75 @@
-## Get [Chocolatey](https://chocolatey.org)
+## Allow execution of scripts
+
+```Set-ExecutionPolicy RemoteSigned```
+
+## Get Chocolatey
+
+[Chocolatey](https://chocolatey.org)
+
+## For users (general & troubleshooting helpers)
 
 ```
-choco install googlechrome
-choco install vlc
-choco install 7zip
-choco install git
-choco install nodejs
+choco install googlechrome -y
+choco install firefox -y
+choco install skype -y
+choco install vlc -y
+choco install 7zip -y
+choco install paint.net -y
+choco install procexp -y
+choco install teamviewer -y
+choco install adobereader -y
+choco install youtube-dl -y
+choco install windirstat -y
+choco install filezilla -y
+choco install audacity -y
+choco install deluge -y
+```
+
+## For users (personal preference)
+
+```
+choco install googledrive -y
+choco install dropbox -y
+```
+
+## For devs - general
+
+```
+# Command line basics
+choco install conemu -y
+choco install curl -y
+choco install wget -y
+
+# FTS, SFTP, SSH, Keys
+choco install putty -y
+choco install winscp -y
+
+# Git
+choco install git -y
+choco install sourcetree -y
+choco install poshgit -y
+
+# Nodejs
+choco install nodejs -y
+
+# VirtualBox & Vagrant (VMs)
+choco install virtualbox -y
+choco install vagrant -y
+
+# A tail GUI for interactive logs viewing
+choco install baretail -y
+```
+
+## For devs - language/tech-stack specific
+
+```
+choco install jdk8 -y
+choco install php -y
+choco install mongodb -y
+```
+
+## For devs - personal preference tools
+
+```
+choco install sublimetext3 -y
 ```
