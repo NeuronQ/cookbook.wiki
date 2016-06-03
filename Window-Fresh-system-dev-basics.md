@@ -80,4 +80,10 @@ choco install dbeaver -y
 
 ```
 choco install sublimetext3 -y
+
+choco install phpstorm
+
+choco install intellijidea-community
+
+choco install webstorm
 ```
