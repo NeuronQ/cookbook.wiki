@@ -2,8 +2,7 @@
 
 **NOTE:** Tmux is client-server. When you start it by running simply `tmux`, it starts the server process if it's not already running, then it creates a new session for you and puts you in this new session.
 
-* (Starting / stopping & sessions)[#Starting / stopping & sessions]
-
+* [Starting / stopping & sessions](Starting / stopping & sessions)
 ---
 ### Starting / stopping & sessions
 
