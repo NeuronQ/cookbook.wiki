@@ -6,6 +6,7 @@
 * [Windows (tabs)](#windows-tabs)
 * [Panes (splits)](#panes-splits)
 * [Config file](#config-file)
+* [Tmuxinator](#tmuxinator)
 
 ---
 ## Starting / stopping & sessions
@@ -25,7 +26,7 @@
 
 ### Detach from session
 
-* `C-b -d` - detach from current session
+* `C-b d` - detach from current session
 
 ### Kill session
 
@@ -56,7 +57,7 @@
 ### More
 * `C-b w` - list windows
 * `C-b f` - find window with text
-* :joinp -s :2` - move window 2 into a new pane in the current window
+* `:joinp -s :2` - move window 2 into a new pane in the current window
 * `:joinp -t :1` - move the current pane into a new pane in window 1
 
 ---
@@ -128,3 +129,26 @@ bind C-a send-prefix
 unbind r
 bind r source-file ~/.tmux.conf
 ```
+
+---
+### Tmuxinator
+
+Mostly to manually save tmux sessions.
+
+https://github.com/tmuxinator/tmuxinator
+
+```
+sudo apt-get install tmuxinator
+```
+
+**NOTE:** This assumes `$EDITOR` variable is set. If not, add `export EDITOR='vim'` (or whatever else you like) to `~/.bashrc` and `source ~/.bashrc` to apply change to current session too.
+
+```
+mux new <project-name> # create and start editing config
+mux open <project-name> # edit config
+mux start <project-name> [-n <session-name>] # start
+```
+
+**NOTES:**
+- the project name becomes the tmux session name (the `-n <session-name>` option can prevnet this when starting so as not to attach to an existing session -  as explained below - but instead to make a new one with the given name, leaving the old one alone)
+- if a session with this name already exists, it attaches to it instead (so kill the session before to apply your changes to its config)
