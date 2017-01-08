@@ -24,7 +24,6 @@ choco install filezilla -y
 choco install audacity -y
 choco install deluge -y
 choco install rufus -y
-choco install ccleaner -y
 ```
 
 ## For users (personal preference)
