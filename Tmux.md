@@ -125,7 +125,7 @@ C-b space      switch to the next layout
 
 **NOTE:** if you see garbage text on screen while selecting, don't worry, it's not real text, just a display bug, you can scroll up/down to clear it up from the afflicted panes.
 
-### Using system clipboard
+#### Using system clipboard
 
 This is for Ubuntu, for MacOS you might need `Opt` instead of `Shift`.
 
