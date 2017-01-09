@@ -5,6 +5,7 @@
 * [Starting / stopping & sessions](##starting--stopping--sessions)
 * [Windows (tabs)](#windows-tabs)
 * [Panes (splits)](#panes-splits)
+* [Copy-Paste](#copy-paste)
 * [Config file](#config-file)
 * [Tmuxinator](#tmuxinator)
 
@@ -82,48 +83,75 @@
 Moving panes around:
 
 ```
-C-a {          move the current pane to the previous position
-C-a }          move the current pane to the next position
-C-a C-o        rotate window ‘up’ (i.e. move all panes)
-C-a M-o        rotate window ‘down’
-C-a !          move the current pane into a new separate
+C-b {          move the current pane to the previous position
+C-b }          move the current pane to the next position
+C-b C-o        rotate window ‘up’ (i.e. move all panes)
+C-b M-o        rotate window ‘down’
+C-b !          move the current pane into a new separate
                window (‘break pane’)
-C-a :move-pane -t :3.2
+C-b :move-pane -t :3.2
                split window 3's pane 2 and move the current pane there
 ```
 
 Resizing panes:
 
 ```
-C-a M-up, C-a M-down, C-a M-left, C-a M-right
+C-b M-up, C-b M-down, C-b M-left, C-b M-right
                resize by 5 rows/columns
-C-a C-up, C-a C-down, C-a C-left, C-a C-right
+C-b C-up, C-b C-down, C-b C-left, C-b C-right
                resize by 1 row/column
 ```
 
 Applying predefined layouts:
 
 ```
-C-a M-1        switch to even-horizontal layout
-C-a M-2        switch to even-vertical layout
-C-a M-3        switch to main-horizontal layout
-C-a M-4        switch to main-vertical layout
-C-a M-5        switch to tiled layout
-C-a space      switch to the next layout
+C-b M-1        switch to even-horizontal layout
+C-b M-2        switch to even-vertical layout
+C-b M-3        switch to main-horizontal layout
+C-b M-4        switch to main-vertical layout
+C-b M-5        switch to tiled layout
+C-b space      switch to the next layout
 ```
+
+---
+### Copy-Paste
+
+#### Using Tmux internal clipboard
+
+- `C-b [`, **OR simply** simply select text with mouse if mouse is on
+- move to start of selection, `C-space` to select, `M-w` at the end of selection to copy it, **OR simply** ...do nothing as text is already copied on selection
+- move to destination
+- `C-b ]` to paste
+
+**NOTE:** if you see garbage text on screen while selecting, don't worry, it's not real text, just a display bug, you can scroll up/down to clear it up from the afflicted panes.
+
+### Using system clipboard
+
+This is for Ubuntu, for MacOS you might need `Opt` instead of `Shift`.
+
+- `Shift + mouse select` for lines selection (will ignore tmux panes!)
+- OR `Ctrl + Shift + mouse select` for rectangular selection
+- `Ctrl + Shift + C` to copy
+- move somewhere else (might need to `Shift + click` to clear the selection)
+- `Ctrl + Shift + V` to paster
+
+**NOTE:** the above thing is not Tmux specific, it works with any "uncooperative" terminal app.
 
 ---
 ## Config file
 
 Loaded by default on start: `~/.tmux.conf`
 
-Things to have in it:
+Things you could have in it:
 
 ```
 # remap prefix to Control + a
-set -g prefix C-a
-unbind C-b
-bind C-a send-prefix
+#set -g prefix C-a
+#unbind C-b
+#bind C-a send-prefix
+
+# mouse
+set -g mouse on
 
 # force a reload of the config file
 unbind r
