@@ -16,8 +16,6 @@ choco install vlc -y
 choco install 7zip -y
 choco install paint.net -y
 choco install procexp -y
-choco install teamviewer -y
-choco install adobereader -y
 choco install youtube-dl -y
 choco install windirstat -y
 choco install filezilla -y
