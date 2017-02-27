@@ -37,6 +37,8 @@ choco install xnviewmp -y
 
 ## For devs - general
 
+**Recommended:** For uniformity with other devs, better to install git the old school way, and skip poshgit.
+
 ```
 # Command line basics
 choco install conemu -y
@@ -50,8 +52,8 @@ choco install winscp -y
 
 # Git
 choco install git -y
-choco install sourcetree -y
-choco install poshgit -y
+#choco install sourcetree -y
+#choco install poshgit -y
 
 # Nodejs
 choco install nodejs -y
