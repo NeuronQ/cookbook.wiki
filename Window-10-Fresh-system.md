@@ -90,3 +90,10 @@ choco install sublimetext3 -y
 
 choco install intellijidea-community -y
 ```
+
+# Setup separate admin account
+
+1. Open an admin propmpt (`Win+X, Command Prompt (Admin) OR Windows PowerShell (Admin)`)
+2. `net user administrator MyPasswordHere /active:yes`
+3. Log in as new Administrator user to confirm it works.
+4. Make your current user non-Admin
