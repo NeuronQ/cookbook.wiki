@@ -91,6 +91,7 @@ choco install mongodb -y
 
 # DB UIs
 choco install dbeaver -y
+choco install studio3t -y # former MongoChef
 #choco install heidisql -y # newer version old-school way...
 ```
 
