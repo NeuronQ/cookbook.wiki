@@ -86,22 +86,21 @@ choco install php -y
 
 # DBs
 choco install mysql
-choco install postgresql
+choco install postgresql-9.3 -y
 choco install mongodb -y
 
 # DB UIs
-#choco install mongochef -y
 choco install dbeaver -y
-choco install heidisql -y
+#choco install heidisql -y # newer version old-school way...
 ```
 
 ## For devs - personal preference tools
 
 ```
 choco install sublimetext3 -y
-
-choco install intellijidea-community -y
 ```
+
+Also a WindowsNginxMariaPHP package if needed: http://wtserver.wtriple.com/ .
 
 # Setup separate admin account
 
