@@ -8,6 +8,8 @@
 
 ## For users (general & troubleshooting helpers)
 
+**Note:** Acrobat reader from Chocolatey seems broken, so install old-school, but remember to skip the add-ware.
+
 ```
 choco install googlechrome -y
 choco install firefox -y
@@ -60,17 +62,20 @@ choco install sourcetree -y
 # Nodejs
 #choco install nodejs -y
 
-# VirtualBox & Vagrant (VMs)
-choco install virtualbox -y
-choco install vagrant -y
+# VirtualBox & Vagrant (VMs) - do not use Chocolatey for these now
+#choco install virtualbox -y
+#choco install vagrant -y
 
 # A tail GUI for interactive logs viewing
 choco install baretail -y
 
-# Advanced color picker
-choco install jcpicker
+# Advanced color picker - choco pacage is broken
+#choco install jcpicker
 # Basic QUICK color picker
 choco install instanteyedropper -y
+
+# Docs
+choco install velocity -y
 ```
 
 ## For devs - language/tech-stack specific
@@ -85,8 +90,9 @@ choco install postgresql
 choco install mongodb -y
 
 # DB UIs
-choco install mongochef -y
+#choco install mongochef -y
 choco install dbeaver -y
+choco install heidisql -y
 ```
 
 ## For devs - personal preference tools
