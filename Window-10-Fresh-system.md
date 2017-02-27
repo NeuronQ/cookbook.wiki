@@ -98,6 +98,8 @@ choco install dbeaver -y
 
 ```
 choco install sublimetext3 -y
+
+choco install visualstudiocode -y
 ```
 
 Also a WindowsNginxMariaPHP package if needed: https://github.com/wnmp/wnmp .
