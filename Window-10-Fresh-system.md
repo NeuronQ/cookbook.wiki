@@ -26,6 +26,8 @@ choco install rufus -y
 
 ## For users (personal preference)
 
+**Recommended:** Install these the old-school way.
+
 ```
 choco install googledrive -y
 choco install dropbox -y
