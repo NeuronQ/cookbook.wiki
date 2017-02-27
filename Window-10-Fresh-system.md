@@ -37,12 +37,14 @@ choco install xnviewmp -y
 
 ## For devs - general
 
-**Recommended:** For uniformity with other devs, better to install git the old school way, and skip poshgit.
+**Recommended 1:** For uniformity with other devs, better to install git the old school way, and skip poshgit.
+
+**Recommended 2:** If you do nodejs dev, use [nvm-windows](https://github.com/coreybutler/nvm-windows) instead.
 
 ```
 # Command line basics
 choco install conemu -y
-choco install curl -y
+#choco install curl -y # part of git bash
 choco install wget -y
 choco install patheditor -y
 
@@ -51,12 +53,12 @@ choco install putty -y
 choco install winscp -y
 
 # Git
-choco install git -y
-#choco install sourcetree -y
+#choco install git -y
+choco install sourcetree -y
 #choco install poshgit -y
 
 # Nodejs
-choco install nodejs -y
+#choco install nodejs -y
 
 # VirtualBox & Vagrant (VMs)
 choco install virtualbox -y
