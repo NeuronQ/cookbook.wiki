@@ -100,7 +100,7 @@ choco install dbeaver -y
 choco install sublimetext3 -y
 ```
 
-Also a WindowsNginxMariaPHP package if needed: http://wtserver.wtriple.com/ .
+Also a WindowsNginxMariaPHP package if needed: https://github.com/wnmp/wnmp .
 
 # Setup separate admin account
 
