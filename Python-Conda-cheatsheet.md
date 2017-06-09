@@ -35,6 +35,8 @@ conda remove -n myenv1 --all
 
 # Windows tips
 
+**TL;DR (brute force solution to most problems):** Just use CMD (`cmd.exe`, the old dos-style shell...) instead of fancier and more modern alternative, and restart shell after changing environments. This is annoying but will let you avoid many weird bugs if really in a hurry...
+
 Generally after `source deactivate` on Bash on Windows, Bash is left in a messed up state, with `conda` not in the path. Simplest solution is to restart shell...
 
 If you come across lots of funny issues with Conda + Python 2.x on Windows (encoding WTFs etc.), switch to using **CMD**, it works much better with this combo than PowerShell or Bash. Also, being stuck in CMD-land, it's useful to remember the `start mycommand ...` and `start /B mycommand ...` tricks for starting background jobs just like you do with `&` suffix in Bash (the `/B` version is if you don't want the extra console window for seeing output or stopping the task).
