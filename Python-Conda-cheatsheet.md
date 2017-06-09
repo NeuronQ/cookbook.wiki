@@ -1,10 +1,10 @@
 # General
 
 ```
-# list environments
+## list environments
 conda info --envs         # list environments
 
-# switch environments
+## switch environments
 source activate myenv1    # activate envronment
 source deactivate myenv1  # deactivate environment
                           # (!on Windows & Git Bash this may require a Bash restart afterwards!)
