@@ -1,10 +1,14 @@
 # General
 
+Note that you can generally add `-y` to avoid prompts for confirmation if using these in shell scripts.
+
+Full docs at: https://conda.io/docs/commands.html#conda-general-commands .
+
 ```bash
 ## list environments
 conda info --envs         # list environments
 
-## switch environments
+## switch environments (without `source` if you use CMD or PowerShell)
 source activate myenv1    # activate envronment
 source deactivate myenv1  # deactivate environment
                           # (!on Windows & Git Bash this may require a Bash restart afterwards!)
