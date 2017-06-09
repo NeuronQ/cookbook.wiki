@@ -1,6 +1,6 @@
 # General
 
-```
+```bash
 ## list environments
 conda info --envs         # list environments
 
