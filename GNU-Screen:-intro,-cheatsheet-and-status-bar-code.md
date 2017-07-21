@@ -12,6 +12,8 @@
 
 `screen -R "my screen 1"` - resume or create a session named *my screen 1*
 
+`screen -X -S <session #> quit` - destroy session
+
 `C-a d` - detach from current screen session
 
 ## Window Managing
