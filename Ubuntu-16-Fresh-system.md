@@ -36,6 +36,22 @@ sudo fc-cache -f -v
 ```
 
 ---
+# Media and stuff
+
+```
+sudo apt-get install vlc -y
+sudo apt-get install gimp -y
+sudo apt-get install inkscape -y
+sudo apt-get install blender -y
+```
+
+* XnViewMP: https://www.xnview.com/en/xnviewmp/
+
+* Joxi screenshot tool: http://joxi.net/download/linux
+
+
+
+---
 # Dev tools
 
 ```
@@ -48,6 +64,7 @@ sudo apt-get install curl -y
 ```
 
 * SublimeText
+* GitKraken
 
 ---
 # IDEs
