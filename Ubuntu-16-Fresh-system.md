@@ -36,6 +36,34 @@ sudo fc-cache -f -v
 ```
 
 ---
-# 
+# Dev tools
 
+```
+sudo apt-get install git -y
+sudo apt-get install tmux -y
+sudo apt-get install tmuxinator -y
+sudo apt-get install emacs -y
+sudo apt-get install vim -y
+```
+
+* SublimeText
+
+---
+# IDEs
+
+* VSCode
+* PyCharm
+
+---
+# Pythons
+
+```
+#sudo apt-get install python
+#sudo apt-get install python3
+sudo apt-get install python-pip
+sudo apt-get install python3-pip
+# NOTE: use pip2 and pip3 commands
+```
+
+* MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed)
 
