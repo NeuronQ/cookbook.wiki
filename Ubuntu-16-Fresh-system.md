@@ -44,6 +44,7 @@ sudo apt-get install tmux -y
 sudo apt-get install tmuxinator -y
 sudo apt-get install emacs -y
 sudo apt-get install vim -y
+sudo apt-get install curl -y
 ```
 
 * SublimeText
