@@ -36,6 +36,11 @@ sudo fc-cache -f -v
 ```
 
 ---
+# Basics
+
+* DropBox
+
+---
 # Media and stuff
 
 ```
@@ -48,8 +53,6 @@ sudo apt-get install blender -y
 * XnViewMP: https://www.xnview.com/en/xnviewmp/
 
 * Joxi screenshot tool: http://joxi.net/download/linux
-
-
 
 ---
 # Dev tools
