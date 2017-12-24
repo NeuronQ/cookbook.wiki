@@ -69,6 +69,9 @@ sudo apt-get install curl -y
 
 * SublimeText
 * GitKraken
+* Docker - you'll likely need to **reboot** before the test example (or anything else...) actually works, despite their install docs not mentioning this
+* VirtualBox
+* Vagrant
 
 ---
 # IDEs
