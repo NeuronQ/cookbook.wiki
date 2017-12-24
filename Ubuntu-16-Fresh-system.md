@@ -48,6 +48,7 @@ sudo apt-get install vlc -y
 sudo apt-get install gimp -y
 sudo apt-get install inkscape -y
 sudo apt-get install blender -y
+sudo apt-get install darktable -y
 ```
 
 * XnViewMP: https://www.xnview.com/en/xnviewmp/
