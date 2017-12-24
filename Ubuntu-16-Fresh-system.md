@@ -69,7 +69,9 @@ sudo apt-get install curl -y
 
 * SublimeText
 * GitKraken
-* Docker - you'll likely need to **reboot** before the test example (or anything else...) actually works, despite their install docs not mentioning this
+* Docker
+  * you'll likely need to **reboot** before the test example (or anything else...) actually works, despite their install docs not mentioning this
+  * also follow their "Linux post-install steps" to **make it usable without `sudo`**
 * VirtualBox
 * Vagrant
 
@@ -102,5 +104,7 @@ sudo pip install virtualenvwrapper
 
 * MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed) -- **IMPORTANT:** answer **NO** when asked whether to change `PATH` automatically (since we'll be using `load/unload_conda_python` helpers from `.bashrc-custom`), but note what the path to its `bin/` is to confirm it's correct
 
+---
+# Node.js
 
-
+* use NVM (post install hint: `source ~/.bashrc` to get it working)
