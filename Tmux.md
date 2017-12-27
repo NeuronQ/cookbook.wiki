@@ -131,6 +131,9 @@ Things you could have in it:
 #unbind C-b
 #bind C-a send-prefix
 
+# proper colors
+set -g default-terminal "screen-256color"
+
 # mouse
 set -g mouse on
 
