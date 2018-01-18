@@ -52,7 +52,7 @@ sudo fc-cache -f -v
 ```
 sudo apt-get install vlc -y
 #sudo apt-get install gimp -y  # DON't use official one, take http://tipsonubuntu.com/2016/08/02/install-gimp-2-9-5-ubuntu-16-04/
-sudo apt-get install inkscape -y
+#sudo apt-get install inkscape -y # PREFERABLY use https://code.launchpad.net/~inkscape.dev/+archive/ubuntu/stable
 sudo apt-get install blender -y
 sudo apt-get install darktable -y
 ```
