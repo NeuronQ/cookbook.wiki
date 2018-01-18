@@ -1,6 +1,12 @@
+---
 # Updates
 
 **Do this first!**
+
+---
+# Fixes
+
+* `sudo apt-get install plymouth-x11` - fixes annoying on-boot error on some (most?) laptops (that has zero consequences probably, but annoying anyway); from https://askubuntu.com/questions/407131/why-is-plymouthd-crashing-on-startup
 
 ---
 # Package management
