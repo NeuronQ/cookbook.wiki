@@ -8,6 +8,18 @@
 
 * `sudo apt-get install plymouth-x11` - fixes annoying on-boot error on some (most?) laptops (that has zero consequences probably, but annoying anyway); from https://askubuntu.com/questions/407131/why-is-plymouthd-crashing-on-startup
 
+* System-tray fixes for quirkier apps:
+
+```
+sudo apt-add-repository ppa:fixnix/indicator-systemtray-unity
+sudo apt-get update
+sudo apt-get install indicator-systemtray-unity
+```
+
+```
+sudo apt-get install sni-qt sni-qt:i386
+```
+
 ---
 # Package management
 
