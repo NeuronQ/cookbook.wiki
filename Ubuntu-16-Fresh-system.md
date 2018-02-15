@@ -20,6 +20,60 @@ sudo apt-get install indicator-systemtray-unity
 sudo apt-get install sni-qt sni-qt:i386
 ```
 
+* switch to lightdm if system freezes on de-suspending
+
+```
+sudo apt-get install lightdm
+sudo dpkg-reconfigure lightdm
+```
+
+---
+# XFCE
+
+* install `xubuntu-desktop` (but use `Xfce` at login instead of `Xubuntu`, that's full of crappy stylings anyway)
+* add capslock2ctrl mapping on start (this is the only version that works ok with switching between multiple kb layouts too): `Settings > Session and Startup`, add command `/usr/bin/setxkbmap -option "ctrl:nocaps"` (and also set keyboard options and add indicator/switcher to panel)
+* install DockBarX (https://github.com/M7S/dockbarx) -  this is mostly for `Win-#` app switching
+* configure DockBarX to auto-start: `Settings > Session and Startup`, add command `/usr/bin/dockx`
+* `sudo apt install arc-theme` - probably only non-ugly xfce theme except the default
+
+---
+# Un-fuck Unity after install of Gnome 3
+
+*NOTE:* This doesn't truly un-fuck everything, it just makes things usable and mostly decent looking...
+
+* Reinstall Unity desktop:
+
+```
+sudo apt-get update
+sudo apt-get install --reinstall ubuntu-desktop
+sudo apt-get install --reinstall unity
+```
+
+* remove all old DE configs
+
+```
+mv ~/.config ~/.config_backup
+```
+
+* replace boot animation
+
+```
+ls -al /etc/alternatives/*plymouth*
+sudo update-alternatives --config default.plymouth
+sudo update-alternatives --config text.plymouth
+```
+
+* optionally switch to lightdm if system freezes on de-suspending
+
+```
+sudo apt-get install lightdm
+sudo dpkg-reconfigure lightdm
+```
+
+* use Gnome Tweak Tool to set desktop to display icons (this will allow Unity to set background)
+
+* use Unity Tweak Tool (first install it) to reset other stuff to default
+
 ---
 # Package management
 
