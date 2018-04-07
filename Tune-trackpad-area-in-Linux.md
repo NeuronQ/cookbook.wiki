@@ -1,6 +1,6 @@
 Example for HP Spectre x360 13-ae002nf to mostly emulate palm rejection.
 
-# See current area
+## See current area
 
 ```
 $ synclient
@@ -31,3 +31,8 @@ $ synclient AreaBottomEdge=4380  # -10%
 $ synclient AreaLeftEdge=1844  # -12.5%
 $ synclient AreaRightEdge=5098  # -12.5%
 ```
+
+
+## Have this run on startup
+
+One way is to add commands to `/etc/rc.local`.
