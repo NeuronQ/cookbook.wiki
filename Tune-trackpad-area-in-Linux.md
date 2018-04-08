@@ -26,10 +26,10 @@ $ less /var/log/Xorg.0.log | grep -i range
 ## Tune
 
 ```
-$ synclient AreaTopEdge=1841  # -20%
-$ synclient AreaBottomEdge=4380  # -10%
-$ synclient AreaLeftEdge=1844  # -12.5%
-$ synclient AreaRightEdge=5098  # -12.5%
+synclient AreaTopEdge=1841  # -20%
+synclient AreaBottomEdge=4380  # -10%
+synclient AreaLeftEdge=1844  # -12.5%
+synclient AreaRightEdge=5098  # -12.5%
 ```
 
 
