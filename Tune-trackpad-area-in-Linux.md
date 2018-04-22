@@ -36,3 +36,10 @@ synclient AreaRightEdge=5098  # -12.5%
 ## Have this run on startup
 
 One way is to add commands to `/etc/rc.local`.
+
+...and probable you also need this on `systemd` systems (most, nowadays):
+
+```
+sudo systemctl enable rc-local.service
+sudo systemctl start rc-local.service
+```
