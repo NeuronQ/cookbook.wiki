@@ -12,6 +12,10 @@
 * Gnome Tweaks: install from Software > Search
   * Top Bar > Clock > Date: On
   * Keyboard & Mouse > Keyboard > Additional Layout Options > Ctr position > Caps Lock as Ctrl: Yes
+* Configure dock to only show windows from current workspace:
+```
+gsettings set org.gnome.shell.extensions.dash-to-dock isolate-workspaces true
+```
 
 ## Gnome Extensions
 
