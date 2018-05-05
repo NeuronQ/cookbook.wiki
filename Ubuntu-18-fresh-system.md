@@ -33,3 +33,36 @@ sudo apt install build-essential -y
 sudo apt install python -y
 sudo apt install python3 -y
 ```
+
+## Useful apps
+
+Install from Ubuntu Software (as Snap Store apps have better chances of being up to date... maybe...):
+
+* VLC
+* Skype
+* Gimp
+* Inkscape
+* Darktable
+* XNViewMP
+* XNSketch
+* qBittorrent
+
+Install manually:
+
+* Chrome
+
+Windows fonts (NOTE: this will require license accepting confirmation).
+
+```
+sudo apt install ttf-mscorefonts-installer
+```
+
+## Browsers fonts config
+
+* Chrome:
+  * settings > fonts: probably keep "medium (recommended)"
+  * page zoom: probably set to 110% or 125%
+
+* Firefox:
+  * fonts settings: probably default size + change to use windows settings
+  * about:config > layout.css.devPixelsPerPx: change from -1.00 to probably 1.10 or 1.25
