@@ -2,7 +2,7 @@
 
 * login/signup to an Ubuntu account to enable LivePatch
 * update
-* remove laucher icons
+* remove laucher icons, pin Terminal icon
 * settings: Applications > Settings
   * Dock: size=32, autohide
   * Devices > Mouse & Trackpad: ...
