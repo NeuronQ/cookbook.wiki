@@ -34,7 +34,7 @@ Get `No Title Bar` extension and configure it from the Tweaks Tool:
 
 ## Terminal config
 
-* Right click > show menu bar: off
+* Edit / Right-click > Preferences > General > Show menubar by default in new terminals: Off
 
 ## Basic dev & power-user tools
 
