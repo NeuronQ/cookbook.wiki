@@ -87,3 +87,25 @@ sudo apt install ttf-mscorefonts-installer
 * Firefox:
   * fonts settings: probably default size + change to use windows settings
   * about:config > layout.css.devPixelsPerPx: change from -1.00 to probably 1.10 or 1.25
+
+## Pythons
+
+```
+# Python 2 & 3: they should be already installed by now!
+#sudo apt-get install python
+#sudo apt-get install python3
+
+# PIP for both
+sudo apt-get install python-pip
+sudo apt-get install python3-pip
+# NOTE: use pip/pip2 and pip3 commands
+
+# Virtualenv and virtualenvwrapper
+# (just install them for 2 and select Python on env creation)
+sudo pip install virtualenv
+sudo pip install virtualenvwrapper
+```
+
+**NOTE:** this is basically the only time you should be using `sudo` with `pip` btw!
+
+* MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed) -- **IMPORTANT:** answer **NO** when asked whether to change `PATH` automatically (since we'll be using `load/unload_conda_python` helpers from `.bashrc-custom`), but note what the path to its `bin/` is to confirm it's correct
