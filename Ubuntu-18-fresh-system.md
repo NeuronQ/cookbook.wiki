@@ -32,6 +32,8 @@ Get `No Title Bar` extension and configure it from the Tweaks Tool:
 * Basic settings > Window control buttons: After app menu
 * Basic settings > Autohide buttons: Off
 
+Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
+
 ## Terminal config
 
 * Edit / Right-click > Preferences > General > Show menubar by default in new terminals: Off
