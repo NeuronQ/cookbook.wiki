@@ -66,11 +66,13 @@ Install manually:
 
 * Chrome (remember to right-click system tray and disallow it to run in background)
 
-Windows fonts (NOTE: this will require license accepting confirmation).
+* Windows fonts (NOTE: this will require license accepting confirmation).
 
 ```
 sudo apt install ttf-mscorefonts-installer
 ```
+
+* SublimeText
 
 ## Browsers fonts config
 
