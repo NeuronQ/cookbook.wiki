@@ -13,6 +13,21 @@
   * Top Bar > Clock > Date: On
   * Keyboard & Mouse > Keyboard > Additional Layout Options > Ctr position > Caps Lock as Ctrl: Yes
 
+## Gnome Extensions
+
+To enable them:
+
+```
+sudo apt install gnome-shell-extensions -y
+sudo apt install chrome-gnome-shell  # needed by browser connector
+```
+
+Visist http://extensions.gnome.org and install browser extension.
+
+Get `No Title Bar` extension and configure it from the Tweaks Tool:
+* Basic settings > Window control buttons: After app menu
+* Basic settings > Autohide buttons: Off
+
 ## Terminal config
 
 * Right click > show menu bar: off
@@ -49,7 +64,7 @@ Install from Ubuntu Software (as Snap Store apps have better chances of being up
 
 Install manually:
 
-* Chrome
+* Chrome (remember to right-click system tray and disallow it to run in background)
 
 Windows fonts (NOTE: this will require license accepting confirmation).
 
