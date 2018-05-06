@@ -38,6 +38,12 @@ Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
 
 * Edit / Right-click > Preferences > General > Show menubar by default in new terminals: Off
 
+## Settings files from old machine
+
+* Grab `.bashrc-custom.sh`, `.bash-powerline.sh`, `.emacs`, `.vimrc` and `.tmux.conf`.
+
+* Add `. ~/.bashrc-custom.sh` to bottom of `.bashrc`.
+
 ## Basic dev & power-user tools
 
 ```
