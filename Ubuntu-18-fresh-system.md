@@ -96,7 +96,7 @@ sudo apt install ttf-mscorefonts-installer
   * fonts settings: probably default size + change to use windows settings
   * about:config > layout.css.devPixelsPerPx: change from -1.00 to probably 1.10 or 1.25
 
-## Pythons
+## Python development
 
 ```
 # Python 2 & 3: they should be already installed by now!
@@ -117,3 +117,9 @@ sudo pip install virtualenvwrapper
 **NOTE:** this is basically the only time you should be using `sudo` with `pip` btw!
 
 * MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed) -- **IMPORTANT:** answer **NO** when asked whether to change `PATH` automatically (since we'll be using `load/unload_conda_python` helpers from `.bashrc-custom`), but note what the path to its `bin/` is to confirm it's correct
+
+## Node.js development
+
+* Install NMV according to instructions at https://github.com/creationix/nvm#installation (`source ./~bashrc`) after.
+* Run `nvm ls` to see local versions, `nvm ls-remote` to see remote/available ones, and `node -v` to see current node version.
+* Install a version like `nvm install v10.0.0` and set it as default by doing `nvm alias default 10.0.0`.
