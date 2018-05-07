@@ -76,7 +76,7 @@ Install from Ubuntu Software (as Snap Store apps have better chances of being up
 
 Install manually:
 
-* Chrome (remember to right-click system tray and disallow it to run in background)
+* Chrome https://www.google.com/chrome/ (remember to right-click system tray and disallow it to run in background)
 
 * Windows fonts (NOTE: this will require license accepting confirmation).
 
@@ -84,7 +84,7 @@ Install manually:
 sudo apt install ttf-mscorefonts-installer
 ```
 
-* SublimeText
+* SublimeText https://www.sublimetext.com/docs/3/linux_repositories.html (also PackageControl https://packagecontrol.io/installation) and copy custom settings
 
 ## Browsers fonts config
 
