@@ -86,6 +86,12 @@ sudo apt install ttf-mscorefonts-installer
 
 * SublimeText https://www.sublimetext.com/docs/3/linux_repositories.html (also PackageControl https://packagecontrol.io/installation) and copy custom settings
 
+* VSCode - then Settings Sync extension to import settings (needs github token)
+
+* PyCharm - to sync settings do:
+  * disable plugin IDE Settings Sync
+  * enable plugin Settings Repository (and config it with right repo and github token)
+
 ## Browsers fonts config
 
 * Chrome:
