@@ -7,7 +7,7 @@
 
 * remove laucher icons, pin Terminal icon
 * settings: Applications > Settings
-  * Dock: size=32, autohide
+  * Dock: size=24, maybe autohide
   * Devices > Mouse & Trackpad: ...
 * Gnome Tweaks: install from Software > Search
   * Top Bar > Clock > Date: On
@@ -91,6 +91,7 @@ sudo apt install ttf-mscorefonts-installer
 * PyCharm - to sync settings do:
   * disable plugin IDE Settings Sync
   * enable plugin Settings Repository (and config it with right repo and github token)
+    * Settings > Tools > Settings Repository > auto sync: turn off if needed
 
 ## Browsers fonts config
 
