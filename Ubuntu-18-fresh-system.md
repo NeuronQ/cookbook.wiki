@@ -47,18 +47,25 @@ Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
 ## Basic dev & power-user tools
 
 ```
-sudo apt install synaptic -y
+# CLI - general (for server too)
 sudo apt install git -y
-sudo apt install tmux -y
-sudo apt install tmuxinator -y
 sudo apt install screen -y
 sudo apt install vim -y
-sudo apt install emacs -y
 sudo apt install curl -y
 sudo apt install httpie -y
 sudo apt install build-essential -y
 sudo apt install python -y
 sudo apt install python3 -y
+
+# CLI - editors and dev tools and stuff
+sudo apt install tmux -y
+sudo apt install tmuxinator -y
+sudp apt install xclip -y
+sudo apt install emacs -y
+
+# GUI
+sudo apt install synaptic -y
+sudo apt install gparted -y
 ```
 
 ## Useful apps
