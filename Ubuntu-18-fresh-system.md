@@ -74,12 +74,14 @@ Install from Ubuntu Software (as Snap Store apps have better chances of being up
 
 * VLC
 * Skype
+* qBittorrent
+* Zeal
+
 * Gimp
 * Inkscape
-* Darktable
 * XNViewMP
+* Darktable
 * XNSketch
-* qBittorrent
 
 Install manually:
 
