@@ -116,18 +116,18 @@ sudo apt install ttf-mscorefonts-installer
 
 ```
 # Python 2 & 3: they should be already installed by now!
-#sudo apt-get install python
-#sudo apt-get install python3
+#sudo apt-get install python -y
+#sudo apt-get install python3 -y
 
 # PIP for both
-sudo apt-get install python-pip
-sudo apt-get install python3-pip
-# NOTE: use pip/pip2 and pip3 commands
+sudo apt-get install python-pip -y
+sudo apt-get install python3-pip -y
+# NOTE: use pip/pip2 and pip3 commands -y
 
 # Virtualenv and virtualenvwrapper
 # (just install them for 2 and select Python on env creation)
-sudo pip install virtualenv
-sudo pip install virtualenvwrapper
+sudo pip install virtualenv -y
+sudo pip install virtualenvwrapper -y
 ```
 
 **NOTE:** this is basically the only time you should be using `sudo` with `pip` btw!
@@ -139,3 +139,37 @@ sudo pip install virtualenvwrapper
 * Install NMV according to instructions at https://github.com/creationix/nvm#installation (`source ./~bashrc`) after.
 * Run `nvm ls` to see local versions, `nvm ls-remote` to see remote/available ones, and `node -v` to see current node version.
 * Install a version like `nvm install v10.0.0` and set it as default by doing `nvm alias default 10.0.0`.
+
+## DBs and stuff like that
+
+### Postgres
+
+```
+sudo apt install postgresql-10 postgresql-client-10 -y
+sudo systemctl disable postgresql -y
+sudo systemctl stop postgresql -y
+```
+
+### RabbitMQ
+
+```
+sudo apt install rabbitmq-server -y
+sudo systemct disable rabbitmq-server
+sudo systemct stop rabbitmq-server
+```
+
+### MariaDB
+
+```
+sudo apt install mariadb-server mariadb-client -y
+sudo systemctl disable mariadb -y
+sudo systemctl stop mariadb -y
+```
+
+### MongoDB
+
+```
+sudo apt install mongodb-server mongodb-clients -y
+sudo systemctl disable mongodb -y
+sudo systemctl stop mongodb -y
+```
