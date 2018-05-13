@@ -36,7 +36,12 @@ Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
 
 ## Terminal config
 
-* Edit / Right-click > Preferences > General > Show menubar by default in new terminals: Off
+* Edit / Right-click > Preferences
+  * General > Show menubar by default in new terminals: Off
+  * Profile > Unnamed / ... > Scrolling
+    * Scroll on output: Off (probably Off by default, and btw, it does the right
+      thing of scrolling on output *when at the bottom of the window*)
+    * Limit scrollback to: 1000000 (1 million)
 
 ## Settings files from old machine
 
