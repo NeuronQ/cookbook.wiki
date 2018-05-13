@@ -68,6 +68,13 @@ sudo apt install synaptic -y
 sudo apt install gparted -y
 ```
 
+## Config git
+
+```
+git config --global user.name "Neuron Q"
+git config --global user.email "io@neuronq.ro"
+```
+
 ## Useful apps
 
 Install from Ubuntu Software (as Snap Store apps have better chances of being up to date... maybe...):
@@ -145,7 +152,7 @@ sudo pip install virtualenvwrapper -y
 ### Postgres
 
 ```
-sudo apt install postgresql-10 postgresql-client-10 -y
+sudo apt install postgresql-10 postgresql-client-10 postgresql-server-dev-10 -y
 sudo apt install pgadmin3 -y
 sudo systemctl disable postgresql -y
 sudo systemctl stop postgresql -y
