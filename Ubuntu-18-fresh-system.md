@@ -146,8 +146,16 @@ sudo pip install virtualenvwrapper -y
 
 ```
 sudo apt install postgresql-10 postgresql-client-10 -y
+sudo apt install pgadmin3 -y
 sudo systemctl disable postgresql -y
 sudo systemctl stop postgresql -y
+```
+
+To set a password for default `postgres` user:
+
+```
+sudo -u postgres psql postgres
+\password postgres
 ```
 
 ### RabbitMQ
@@ -166,6 +174,23 @@ sudo systemctl disable mariadb -y
 sudo systemctl stop mariadb -y
 ```
 
+Setting things up (REQUIRED!):
+
+```
+sudo mysql_secure_installation
+# follow prompts and set root password
+# (but you will still NOT be able to login as root without sudo!)
+```
+
+```
+sudo mysql -u root
+CREATE USER 'your_system_user'@'localhost' IDENTIFIED BY 'some_password';
+GRANT ALL PRIVILEGES ON *.* TO 'your_system_user'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+```
+Now you can login with `mysql -p`.
+
 ### MongoDB
 
 ```
@@ -173,3 +198,6 @@ sudo apt install mongodb-server mongodb-clients -y
 sudo systemctl disable mongodb -y
 sudo systemctl stop mongodb -y
 ```
+
+Compass CE from here: https://www.mongodb.com/download-center?jmp=nav#compass
+
