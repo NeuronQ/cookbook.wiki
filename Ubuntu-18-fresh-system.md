@@ -54,6 +54,7 @@ sudo apt install vim -y
 sudo apt install curl -y
 sudo apt install httpie -y
 sudo apt install build-essential -y
+sudo apt install libffi-dev libssl-dev -y
 sudo apt install python -y
 sudo apt install python3 -y
 
@@ -123,8 +124,8 @@ sudo apt install ttf-mscorefonts-installer
 
 ```
 # Python 2 & 3: they should be already installed by now!
-#sudo apt-get install python -y
-#sudo apt-get install python3 -y
+#sudo apt-get install python python-dev -y
+#sudo apt-get install python3 python3-dev -y
 
 # PIP for both
 sudo apt-get install python-pip -y
@@ -208,3 +209,8 @@ sudo systemctl stop mongodb -y
 
 Compass CE from here: https://www.mongodb.com/download-center?jmp=nav#compass
 
+## GDAL - Geospatial Data Abstraction Library
+
+```
+sudo apt install gdal-bin gdal-data -y
+```
