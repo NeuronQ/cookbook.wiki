@@ -66,7 +66,7 @@ sudo apt install python3 -y
 # CLI - editors and dev tools and stuff
 sudo apt install tmux -y
 sudo apt install tmuxinator -y
-sudp apt install xclip -y
+sudo apt install xclip -y
 sudo apt install emacs -y
 
 # GUI
@@ -85,17 +85,22 @@ git config --global user.email "io@neuronq.ro"
 
 ## Useful apps
 
+```
+sudo apt install -y vlc  # snap version is fubared...
+sudo apt install -y qbittorrent
+sudo apt install -y zeal
+```
+
 Install from Ubuntu Software (as Snap Store apps have better chances of being up to date... maybe...):
 
-* VLC
 * Skype
-* qBittorrent
-* Zeal
 
 * Gimp
 * Inkscape
-* XNViewMP
 * Darktable
+
+# optionally:
+* XNViewMP
 * XNSketch
 
 Install manually:
