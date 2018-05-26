@@ -140,6 +140,14 @@ sudo apt install ttf-mscorefonts-installer
   * enable plugin Settings Repository (and config it with right repo and github token)
     * Settings > Tools > Settings Repository > auto sync: turn off if needed
 
+...also dot this (which will probably help other IDEs too):
+
+```
+###################################################################
+# Tweak suggested by JetBrains
+fs.inotify.max_user_watches = 524288
+```
+
 ## Browsers fonts config
 
 * Chrome:
