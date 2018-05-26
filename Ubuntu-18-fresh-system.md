@@ -178,7 +178,7 @@ sudo pip install virtualenv
 ```
 sudo apt install postgresql-10 postgresql-client-10 postgresql-server-dev-10 -y
 sudo apt install pgadmin3 -y
-apt-get install postgis
+sudo apt install postgis -y
 sudo systemctl disable postgresql -y
 sudo systemctl stop postgresql -y
 ```
