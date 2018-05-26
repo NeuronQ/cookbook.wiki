@@ -99,7 +99,7 @@ Install from Ubuntu Software (as Snap Store apps have better chances of being up
 * Inkscape
 * Darktable
 
-# optionally:
+# maybe:
 * XNViewMP
 * XNSketch
 
@@ -112,6 +112,8 @@ Install manually:
 ```
 sudo apt install ttf-mscorefonts-installer
 ```
+
+* Dropbox https://www.dropbox.com/install-linux
 
 * SublimeText https://www.sublimetext.com/docs/3/linux_repositories.html (also PackageControl https://packagecontrol.io/installation) and copy custom settings
 
