@@ -169,7 +169,7 @@ sudo pip install virtualenv
 
 * Install NMV according to instructions at https://github.com/creationix/nvm#installation (`source ./~bashrc`) after.
 * Run `nvm ls` to see local versions, `nvm ls-remote` to see remote/available ones, and `node -v` to see current node version.
-* Install a version like `nvm install v10.0.0` and set it as default by doing `nvm alias default 10.0.0`.
+* Install a version like `nvm install 10.0.0` and set it as default by doing `nvm alias default 10.0.0`. (Note that `nvm ls-remote` shows versions like `v10.0.0`, but when doing and `nvm install ...` you gotta mention the without the `v` eg. `10.0.0` not `v10.0.0`)
 
 ## DBs and stuff like that
 
