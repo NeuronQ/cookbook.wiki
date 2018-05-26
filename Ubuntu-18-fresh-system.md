@@ -140,13 +140,14 @@ sudo apt install ttf-mscorefonts-installer
   * enable plugin Settings Repository (and config it with right repo and github token)
     * Settings > Tools > Settings Repository > auto sync: turn off if needed
 
-...also dot this (which will probably help other IDEs too):
+...also dot this (which will probably help other IDEs too) to either /etc/sysctl.conf file or a new *.conf file (e.g. idea.conf) under /etc/sysctl.d/ directory:
 
 ```
 ###################################################################
 # Tweak suggested by JetBrains
 fs.inotify.max_user_watches = 524288
 ```
+and this to apply changes instantly: `sudo sysctl -p --system`.
 
 ## Browsers fonts config
 
