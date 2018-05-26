@@ -74,6 +74,8 @@ sudo apt install synaptic -y
 sudo apt install gparted -y
 ```
 
+Install manually: GitKraken.
+
 ## Config git
 
 ```
