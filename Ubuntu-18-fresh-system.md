@@ -194,8 +194,8 @@ sudo -u postgres psql postgres
 
 ```
 sudo apt install rabbitmq-server -y
-sudo systemct disable rabbitmq-server
-sudo systemct stop rabbitmq-server
+sudo systemctl disable rabbitmq-server
+sudo systemctl stop rabbitmq-server
 ```
 
 ### MariaDB
