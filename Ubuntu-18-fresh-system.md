@@ -102,6 +102,7 @@ sudo apt install -y zeal
 
 Install from Ubuntu Software (as Snap Store apps have better chances of being up to date... maybe...):
 
+* Chromium  # using snap because repo version is probably outdated
 * Skype
 
 * Gimp
