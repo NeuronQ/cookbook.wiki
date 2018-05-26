@@ -43,6 +43,12 @@ Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
       thing of scrolling on output *when at the bottom of the window*)
     * Limit scrollback to: 1000000 (1 million)
 
+## Nautilus (file browser) config:
+
+* top menu > Preferences > Views:
+  * Sort folders before files: On
+  * Allow folders to be expanded: On
+
 ## Harware monitoring and stuff
 
 ```
@@ -109,9 +115,9 @@ Install from Ubuntu Software (as Snap Store apps have better chances of being up
 * Inkscape
 * Darktable
 
-# maybe:
-* XNViewMP
-* XNSketch
+* maybe:
+  * XNViewMP
+  * XNSketch
 
 Install manually:
 
