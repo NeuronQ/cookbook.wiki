@@ -148,8 +148,8 @@ sudo apt-get install python3-pip -y
 
 # Virtualenv and virtualenvwrapper
 # (just install them for 2 and select Python on env creation)
-sudo pip install virtualenv -y
-sudo pip install virtualenvwrapper -y
+sudo pip install virtualenv
+#sudo pip install virtualenvwrapper  # maybe?
 ```
 
 **NOTE:** this is basically the only time you should be using `sudo` with `pip` btw!
