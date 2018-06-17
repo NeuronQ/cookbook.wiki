@@ -2,7 +2,7 @@
 
 ## Basics
 
-`screen -list` - list current screen sessions
+`screen -list` / `screen -ls` - list current screen sessions
 
 `screen -S myscreen1` - create a new session named *myscreen1*
 
