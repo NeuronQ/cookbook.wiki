@@ -69,6 +69,7 @@ sudo apt get install psensor -y  # usable GUI that also shows in system tray
 
 ```
 # CLI - general (for server too)
+sudo apt install unzip -y
 sudo apt install git -y
 sudo apt install screen -y
 sudo apt install vim -y
