@@ -165,6 +165,9 @@ and this to apply changes instantly: `sudo sysctl -p --system`.
 
 ## Python development
 
+### Basics
+Using distro's Python 2 and 3, with PIP and virtualenv.
+
 ```
 # Python 2 & 3: they should be already installed by now!
 #sudo apt-get install python python-dev -y
@@ -183,7 +186,19 @@ sudo pip install virtualenv
 
 **NOTE:** this is basically the only time you should be using `sudo` with `pip` btw!
 
-* MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed) -- **IMPORTANT:** answer **NO** when asked whether to change `PATH` automatically (since we'll be using `load/unload_conda_python` helpers from `.bashrc-custom`), but note what the path to its `bin/` is to confirm it's correct
+### Pyenv and Pyenv-virtualenv
+
+Ensure you have these pyenv deps:
+```sh
+sudo apt-get install libssl-dev -y
+sudo apt-get install zlib1g-dev -y
+```
+Install Pyenv using pyenv-installer (this will also install pyenv virtualenv):
+* https://github.com/pyenv/pyenv-installer
+
+Ensure you also have `eval "$(pyenv virtualenv-init -)"` in bash config/profile at the end.
+
+* DEPRECATED (use pyenv for this instead) - MiniConda: download from https://conda.io/miniconda.html (use Python 3 versionm it can also create Python 2 environments if needed) -- **IMPORTANT:** answer **NO** when asked whether to change `PATH` automatically (since we'll be using `load/unload_conda_python` helpers from `.bashrc-custom`), but note what the path to its `bin/` is to confirm it's correct
 
 ## Node.js development
 
