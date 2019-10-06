@@ -58,7 +58,7 @@ Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
 sudo apt-get install lm-sensors hddtemp
 sudo sensors-detect  # answering "yes" to all didn't break anything on hp spectre x360 late 2017
 sensors  # to check it works
-sudo apt get install psensor -y  # usable GUI that also shows in system tray
+sudo apt-get install psensor -y  # usable GUI that also shows in system tray
 ```
 
 ## Settings files from old machine
