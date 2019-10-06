@@ -7,7 +7,7 @@
 
 * remove laucher icons, pin Terminal icon
 * settings: Applications > Settings
-  * Dock: size=32
+  * Dock: size=32; autohide
   * Devices > Mouse & Trackpad: ...
   * Power > When the Power Button is pressed: Suspend (this is usually the "expected" behavior you'd want; also, Alt + Power icon click suspends instead of shutdown)
   * Settings > Region & Language > Format: UK probably
