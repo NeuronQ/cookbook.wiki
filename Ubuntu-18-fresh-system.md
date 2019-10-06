@@ -10,7 +10,8 @@
   * Dock: size=32
   * Devices > Mouse & Trackpad: ...
   * Power > When the Power Button is pressed: Suspend (this is usually the "expected" behavior you'd want; also, Alt + Power icon click suspends instead of shutdown)
-  * Setting > Region & Language > Format: UK probably
+  * Settings > Region & Language > Format: UK probably
+  * Settings > Region & Language > Input Sources: ...
 * Gnome Tweaks: install from Software > Search
   * Top Bar > Clock > Date: On
   * Keyboard & Mouse > Keyboard > Additional Layout Options > Ctr position > Caps Lock as Ctrl: Yes
