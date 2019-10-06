@@ -86,7 +86,7 @@ sudo apt install python3 -y
 sudo apt install tmux -y
 sudo apt install tmuxinator -y
 sudo apt install xclip -y
-sudo apt install emacs -y
+#sudo apt install emacs -y
 
 # GUI
 sudo apt install synaptic -y
