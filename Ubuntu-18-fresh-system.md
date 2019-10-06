@@ -37,6 +37,14 @@ Get `No Title Bar` extension and configure it from the Tweaks Tool:
 
 Get `Impatience` and set "Speed scaling" to 0.5 to make animations 2x faster.
 
+## (optional) Theme / Aesthetics
+
+```sh
+audo apt-get install adwaita-icon-theme-full -y
+audo apt-get install arc-theme -y
+audo apt-get install gnome-themes-gilouche -y
+```
+
 ## Terminal config
 
 * Edit / Right-click > Preferences
