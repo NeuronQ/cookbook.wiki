@@ -188,6 +188,8 @@ sudo pip install virtualenv
 
 ### Pyenv and Pyenv-virtualenv
 
+https://github.com/pyenv/pyenv-virtualenv
+
 Ensure you have these pyenv deps:
 ```sh
 sudo apt-get install libssl-dev -y
